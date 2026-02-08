@@ -1,0 +1,11 @@
+curl -X POST http://localhost:8080/set \
+  -H "Content-Type: application/json" \
+  -d '{"key":"name","value":"arshad","ttl":5}'
+
+
+
+curl http://localhost:8080/get?key=name
+
+
+sleep 6
+curl http://localhost:8080/get?key=name
